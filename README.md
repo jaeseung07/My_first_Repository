@@ -1,2 +1,11 @@
 # My_first_Repository
 my first repository 
+
+## GitHub Learning
+
+This repository is my GitHub practice space.
+
+### Learning Progress
+- Lesson 1: Git and GitHub
+- Lesson 2: Repository
+- Lesson 3: Commit
