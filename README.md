@@ -9,3 +9,4 @@ This repository is my GitHub practice space.
 - Lesson 1: Git and GitHub
 - Lesson 2: Repository
 - Lesson 3: Commit
+- Lesson 4: Git Working Spaces
