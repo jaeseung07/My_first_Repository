@@ -10,3 +10,7 @@ This repository is my GitHub practice space.
 - Lesson 2: Repository
 - Lesson 3: Commit
 - Lesson 4: Git Working Spaces
+
+## Git Branch Practice
+
+This section was added in test-branch.
