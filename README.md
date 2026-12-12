@@ -3,7 +3,7 @@ my first repository
 
 ## GitHub Learning
 
-This repository is my GitHub practice space.
+This repository is my Git version control practice space.
 
 ### Learning Progress
 - Lesson 1: Git and GitHub
