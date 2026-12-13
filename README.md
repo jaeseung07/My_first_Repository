@@ -14,3 +14,7 @@ This repository is my Git version control practice space.
 ## Git Branch Practice
 
 This section was added in test-branch.
+
+## Pull Request Practice
+
+This section is for practicing Pull Requests.
