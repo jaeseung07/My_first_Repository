@@ -22,3 +22,7 @@ This section is for practicing Pull Requests.
 ## Reset and Revert Practice
 
 This section is for practicing Git reset and revert.
+
+### Reset Practice
+
+This content will be used for reset practice.
