@@ -18,3 +18,7 @@ This section was added in test-branch.
 ## Pull Request Practice
 
 This section is for practicing Pull Requests.
+
+## Reset and Revert Practice
+
+This section is for practicing Git reset and revert.
