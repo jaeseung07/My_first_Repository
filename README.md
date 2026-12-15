@@ -26,3 +26,7 @@ This section is for practicing Git reset and revert.
 ### Reset Practice
 
 This content will be used for reset practice.
+
+### Incorrect Content
+
+This content was added by mistake and should be reverted.
